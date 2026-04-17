@@ -1,0 +1,19 @@
+{
+  "repositories": {
+    "kyc": {
+      "name": "ID-Verification-OpenKYC",
+      "displayName": "KYC (ID Verification)",
+      "graphPath": "../ID-Verification-OpenKYC/graphify-out/graph.json",
+      "description": "Identity verification system with document validation and biometric checks",
+      "aliases": ["kyc", "id-verification", "verification", "idkit"]
+    },
+    "ocr": {
+      "name": "EasyOCR",
+      "displayName": "OCR (EasyOCR - Text Recognition)",
+      "graphPath": "../EasyOCR/graphify-out/graph.json",
+      "description": "Ready-to-use OCR with 80+ languages support. Python-based text detection and recognition library.",
+      "aliases": ["ocr", "easyocr", "text-recognition", "document-ocr", "text-extraction"]
+    }
+  },
+  "default": "kyc"
+}
